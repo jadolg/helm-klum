@@ -3,6 +3,16 @@ entries:
   klum:
   - apiVersion: v2
     appVersion: v0.8.19
+    created: "2026-12-21T15:27:05.673276426+01:00"
+    description: Kubernetes Lazy User Manager
+    digest: 832f7a3f90ce4c26a6fdbddb46461d6fc3518688c76d7de3071e793be03e18e8
+    name: klum
+    type: application
+    urls:
+    - https://jadolg.github.io/helm-klum/klum-1.17.3.tgz
+    version: 1.17.3
+  - apiVersion: v2
+    appVersion: v0.8.19
     created: "2026-10-10T12:05:12.096806714+02:00"
     description: Kubernetes Lazy User Manager
     digest: 3c9fc7fa1fd7def9fd8948fd0ae364f7c94db9bae731d13c509831c62b5372c6
